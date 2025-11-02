@@ -1,0 +1,11 @@
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\bin\Debug\net9.0\LAB11-OsmarAE.Domain.deps.json
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\bin\Debug\net9.0\LAB11-OsmarAE.Domain.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\bin\Debug\net9.0\LAB11-OsmarAE.Domain.pdb
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.AssemblyInfoInputs.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.AssemblyInfo.cs
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.csproj.CoreCompileInputs.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\refint\LAB11-OsmarAE.Domain.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\LAB11-OsmarAE.Domain.pdb
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Domain\obj\Debug\net9.0\ref\LAB11-OsmarAE.Domain.dll

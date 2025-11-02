@@ -1,0 +1,17 @@
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Infrastructure.deps.json
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Infrastructure.runtimeconfig.json
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Infrastructure.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Infrastructure.pdb
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Domain.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\bin\Debug\net9.0\LAB11-OsmarAE.Domain.pdb
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.csproj.AssemblyReference.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.GeneratedMSBuildEditorConfig.editorconfig
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.AssemblyInfoInputs.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.AssemblyInfo.cs
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.csproj.CoreCompileInputs.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-Os.396D338C.Up2Date
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\refint\LAB11-OsmarAE.Infrastructure.dll
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.pdb
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\LAB11-OsmarAE.Infrastructure.genruntimeconfig.cache
+C:\Users\wilfr\RiderProjects\LAB11-OsmarAE\LAB11-OsmarAE.Infrastructure\obj\Debug\net9.0\ref\LAB11-OsmarAE.Infrastructure.dll
